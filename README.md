@@ -11,7 +11,7 @@
 [![Database: Supabase PostgreSQL](https://img.shields.io/badge/Database-Supabase%20PostgreSQL-252429?style=flat-square)](https://supabase.com/)
 [![Storage: Supabase Storage](https://img.shields.io/badge/Storage-Supabase%20Storage-252429?style=flat-square)](https://supabase.com/storage)
 
-[Live Demo](#live-demo) · [Core Capabilities](#core-capabilities) · [Architecture](#system-architecture) · [Engineering Highlights](#engineering-highlights)
+[Live Demo](https://ingenium-ai.vercel.app/) · [Core Capabilities](https://ingenium-ai.vercel.app/#core-capabilities) · [Architecture](#system-architecture) · [Engineering Highlights](#engineering-highlights)
 
 > **Repository Notice:** The production source code for **Ingenium** is maintained in a private repository. This showcase repository presents the platform architecture, capabilities, and technical design. Source walkthroughs are available on request.
 
@@ -129,8 +129,8 @@ flowchart LR
 
 ## Live Demo
 
-- **Production App:** `https://<your-vercel-domain>` *(replace with your live URL)*
-- **Screenshots / Walkthrough:** *(Add your Light Mode, Dark Mode, Live Interview, and Executive Dossier screenshots here)*
+- **Production App:** `https://ingenium-ai.vercel.app/` 
+
 
 ---
 
